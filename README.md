@@ -27,6 +27,15 @@ The code is private, so the projects below show how I work.
 
 All of them have tests that run on every push. Some started as client work; those versions were rewritten without client names or data.
 
+## How I work with AI
+
+Claude Code is my main development tool. I also run Hermes Agent for scheduled tasks and use Codex for a second opinion.
+
+- **Rules first.** Each project has a file with its goal, limits and commands, so the agent starts with the right context.
+- **Separate roles.** One agent plans or writes, and another reviews. Skills and plugins cover the steps I repeat.
+- **Proof before done.** Tests must pass, and I read the change before it goes out.
+- **I stay responsible.** I decide what gets built and can explain what ships.
+
 ## Tools I use
 
 **AI and automation:** LLM agents, RAG, MCP, Flowise, Langflow, n8n, Power Automate, WhatsApp Cloud API<br>
