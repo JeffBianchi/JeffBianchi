@@ -2,7 +2,7 @@
 
 I build AI agents and automation that people use at work. I act as product owner and full-stack developer, so I decide what is worth building and then write it.
 
-**Open to:** AI Engineer, AI Automation and Full-Stack roles in the Netherlands. Based in Porto, Portugal, and ready to relocate.
+Based in Porto, Portugal.
 
 ## What I do today
 
