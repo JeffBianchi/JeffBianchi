@@ -1,8 +1,19 @@
 # Hi, I'm Jefferson
 
-I build automation and AI tools for small businesses, and I work on both sides of the job: deciding what is worth building, as product owner, and writing the code, as full-stack developer.
+I build AI agents and automation that people use at work. I act as product owner and full-stack developer, so I decide what is worth building and then write it.
 
-Before software I spent years in purchasing and data analysis, so I tend to start from the process, not the technology. I also run [MaitAi](https://maitai.com.br), an IT and AI consultancy. Based in Porto, Portugal.
+**Open to:** AI Engineer, AI Automation and Full-Stack roles in the Netherlands. Based in Porto, Portugal, and ready to relocate.
+
+## What I do today
+
+At **Gábor IA**, I am product owner and full-stack developer of a customer-service platform in production. It combines WhatsApp, AI agents, CRM and billing.
+
+- Serves 700+ condominiums, with more than 40,000 service interactions handled
+- AI agents with tools and RAG, including one that checks debts, reissues invoices and hands off to a person when needed
+- Guardrails that make the agents refuse questions outside their scope
+- 990+ backend and 470+ frontend automated tests
+
+The code is private, so the projects below show how I work.
 
 ## Projects
 
@@ -18,8 +29,10 @@ All of them have tests that run on every push. Some started as client work; thos
 
 ## Tools I use
 
-**Code:** Python, C# and .NET, TypeScript, React, Node.js, SQL<br>
-**AI and automation:** LLM integration, MCP, WhatsApp Cloud API, Power Automate, n8n, Langflow<br>
+**AI and automation:** LLM agents, RAG, MCP, Flowise, Langflow, n8n, Power Automate, WhatsApp Cloud API<br>
+**Code:** Python, TypeScript, React, Node.js, C# and .NET, SQL<br>
 **Data and delivery:** Power BI, Jira, Scrum
+
+Before software I spent years in purchasing and data analysis, so I start from the process, not the technology. I also run [MaitAi](https://maitai.com.br), an IT and AI consultancy.
 
 Portuguese (native) and English. More about me on [LinkedIn](https://www.linkedin.com/in/jeffersonpedrozo).
